@@ -81,3 +81,12 @@ cd mini-crm
 npm install
 npm install @reduxjs/toolkit react-redux
 npm run dev
+
+# Redux video 
+[Getting Started](https://react-redux.js.org/introduction/getting-started)
+
+- setup leadSlice.ts
+- setup store.ts
+- setup main.tsx
+- setup LeadsList.tsx
+- update App.tsx

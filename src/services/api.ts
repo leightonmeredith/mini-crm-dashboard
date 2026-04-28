@@ -1,4 +1,3 @@
-// import { Lead } from "../types/Lead";
 import type { Lead } from "../types/Lead";
 
 export const fetchLeads = async (): Promise<Lead[]> => {
@@ -20,6 +19,6 @@ export const fetchLeads = async (): Promise<Lead[]> => {
           lastActivity: "Emailed yesterday",
         },
       ]);
-    }, 800)
+    }, 1000),
   );
 };

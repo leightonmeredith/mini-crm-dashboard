@@ -1,13 +1,21 @@
 import { useEffect } from "react";
-import { useDispatch, useSelector } from "react-redux";
-import type { RootState, AppDispatch } from "../../app/store";
+import { useDispatch } from "react-redux";
+import {
+  type RootState,
+  type AppDispatch,
+  useAppSelector,
+} from "../../app/store";
 import { loadLeads } from "./leadsSlice";
 import { LeadCard } from "./LeadCard";
 
 export const LeadsList = () => {
+  // useDispatch returns ref to dispatch fxn. A modern alt to mapDispatchProps in connect() HOC pattern
   const dispatch = useDispatch<AppDispatch>();
-  const { leads, loading, error } = useSelector(
-    (state: RootState) => state.leads
+
+  //useSelector typically used alongside useDispatch to read data from Redux store
+  //update.. changed useSelector to useAppSelector
+  const { leads, loading, error } = useAppSelector(
+    (state: RootState) => state.leads,
   );
 
   useEffect(() => {
